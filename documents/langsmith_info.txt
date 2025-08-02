@@ -1,0 +1,4 @@
+LangSmith is a developer platform for debugging, testing, and evaluating LLM applications.
+It helps developers understand how their LLM apps are performing, trace executions, and compare prompts or model responses.
+LangSmith integrates easily with LangChain, OpenAI, Ollama, and custom LLM setups.
+It supports human and LLM-as-a-judge evaluations, automated testing, and CI integration.

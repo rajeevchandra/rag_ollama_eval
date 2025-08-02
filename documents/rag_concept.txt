@@ -1,0 +1,3 @@
+Retrieval-Augmented Generation (RAG) combines document retrieval and language generation.
+RAG systems fetch relevant context chunks using a retriever and pass them to a language model.
+This improves factual accuracy and grounding of LLM responses in real-world data.

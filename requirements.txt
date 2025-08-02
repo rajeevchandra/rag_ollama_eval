@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langsmith
+faiss-cpu
+unstructured
+sentence-transformers
+python-dotenv

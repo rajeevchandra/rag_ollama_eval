@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  rag-ollama:
+    network_mode: "host"  # Enables access to Ollama running on host
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true

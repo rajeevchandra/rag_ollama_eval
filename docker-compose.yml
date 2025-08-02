@@ -1,0 +1,11 @@
+services:
+  rag-ollama:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    environment:
+      - LANGCHAIN_API_KEY=""
+      - LANGCHAIN_PROJECT=ollama-rag-eval
+    depends_on: []

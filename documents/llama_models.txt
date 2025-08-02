@@ -1,0 +1,3 @@
+LLaMA (Large Language Model Meta AI) is a family of open-source foundation models by Meta AI.
+LLaMA 2 and LLaMA 3 are competitive with proprietary models and can be used locally via tools like Ollama.
+These models are optimized for low resource consumption and support multiple inference tasks.

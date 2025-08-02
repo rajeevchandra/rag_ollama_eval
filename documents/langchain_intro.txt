@@ -1,0 +1,3 @@
+LangChain is a framework to build applications powered by language models.
+It provides tools for chaining prompts, integrating tools and memory, and deploying LLM pipelines.
+LangChain supports both cloud and local LLM backends and integrates with LangSmith for observability.
